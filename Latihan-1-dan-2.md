@@ -1,6 +1,6 @@
 # LATIHAN 1
 1. Menulis kode html untuk form, dengan menggunakan editor (saya menggunakan vscode) dan simpan kedalam file berekstensi 
-   .html
+   .html.
    **inputform.html**
 
 2. kemudian menulis kode php yang digunakan untuk menampilkan hasil data yang kita tuliskan pada form html tersebut 
@@ -22,8 +22,8 @@
    kedalam file berekstensi .html
    **formhs.html**
 2. kemudian membuat program form phpnya yang digunakan untuk memunculkan hasil input html.
-   **mhs.php **
-3. letakkan file html dan php tersebut pada Xampp/htdocs untuk dapat dijalankan pada web browser.
+   **mhs.php**
+3. letakkan file html dan php tersebut pada Xampp/htdocs/test untuk dapat dijalankan pada web browser.
 
 4. ketikan http://localhost/test/inputform.html lalu isikan data-datanya klik kirim, maka akan muncul tampilan data yang 
    telah diisi pada form html.
