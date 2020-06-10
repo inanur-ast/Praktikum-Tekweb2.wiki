@@ -19,7 +19,7 @@
 
 # LATIHAN 2
 1. Menulis kode html yang sudah tertera di **latihan 2** dapat menggunakan editor (saya menggunakan vscode) dan simpan 
-   kedalam file berekstensi .html
+   kedalam file berekstensi .html.
    **formhs.html**
 2. kemudian membuat program form phpnya yang digunakan untuk memunculkan hasil input html.
    **mhs.php**
