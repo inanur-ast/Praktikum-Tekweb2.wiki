@@ -57,7 +57,6 @@
    Lalu, isikan data-datanya klik kirim. 
    
    ![hasil11](https://user-images.githubusercontent.com/62318055/84508319-4e0dad80-acec-11ea-9140-d649d8875597.png)
-
    Maka akan muncul tampilan data yang telah diisi pada form html. 
    
    ![hasil111](https://user-images.githubusercontent.com/62318055/84508237-333b3900-acec-11ea-84ea-f70528f49fec.png)
