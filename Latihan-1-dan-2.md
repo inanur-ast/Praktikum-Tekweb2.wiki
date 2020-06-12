@@ -41,21 +41,27 @@
    Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai Tag `table`. Tag `tr` 
    **mendefinisikan baris tabel dan Tag `td` mendefinisikan sel tabel. Tag `b` atau Bold digunakan untuk 
    mempertebal tulisan. 
+   
    ![bio](https://user-images.githubusercontent.com/62318055/84508295-451cdc00-acec-11ea-94cb-7a00e86a54a8.PNG)
 
 3. Untuk menjalankan program php letakkan file html dan php tersebut pada **Xampp/htdocs** yang merupakan lokasi default 
    untuk meletakkan halaman web dan aplikasi web di XAMPP. Lalu, membuat folder baru dengan nama **“test”**.
+   
    ![lokasi](https://user-images.githubusercontent.com/62318055/84508243-3504fc80-acec-11ea-95d8-e1c1040cf374.PNG)
 
 4. Untuk mencobanya terlebih dahulu hidupkan xampp (apache, mysql), kemudian jalankan web browser. Tuliskan alamat 
    **http://localhost/test/inputform.html** 
+   
    ![hasil1](https://user-images.githubusercontent.com/62318055/84508317-4d751700-acec-11ea-89bf-3742d212946d.PNG)
 
    Lalu, isikan data-datanya klik kirim. 
+   
    ![hasil11](https://user-images.githubusercontent.com/62318055/84508319-4e0dad80-acec-11ea-9140-d649d8875597.png)
 
    Maka akan muncul tampilan data yang telah diisi pada form html. 
+   
    ![hasil111](https://user-images.githubusercontent.com/62318055/84508237-333b3900-acec-11ea-84ea-f70528f49fec.png)
+
 ## LATIHAN 2
 ***
 
