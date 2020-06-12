@@ -25,11 +25,11 @@
    nama, tidak ada data dari daftar drop-down yang akan dikirimkan). kemudian menggunakan Tag `option` di dalam elemen 
    `select` menentukan opsi (hanya bisa memilih satu pilihan) yang tersedia di daftar. Untuk Value digunakan untuk 
    memberikan nilai pada label.
-   
+   ![c](https://user-images.githubusercontent.com/62318055/84508298-45b57280-acec-11ea-8de3-6651440a0f86.png)
 
    **KIRIM** dengan menggunakan tag `input` dan **type submit**. Saat diklik kirim maka halaman akan merujuk ke file 
    biodata.php 
-
+   
 
 2. kemudian menulis kode php yang digunakan untuk menampilkan hasil data yang kita tuliskan pada form html tersebut 
    setelah diklik tombol submit. Sehingga penulisannya pun harus diperhatikan antara penulisan pada html dan php karena 
