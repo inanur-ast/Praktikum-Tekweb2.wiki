@@ -17,7 +17,7 @@
    **Jenis Kelamin** dengan menggunakan tag `input` dan **type Radio**. **Atribut name** diperlukan untuk 
    mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan 
    dikirimkan).
-   ![b](https://user-images.githubusercontent.com/62318055/84508288-42ba8200-acec-11ea-99ee-668a12a507d0.png)
+   ![b](https://user-images.githubusercontent.com/62318055/84510400-44d21000-acef-11ea-99d4-922a89ca9ad4.png)
 
    **Program Studi** dengan membuat daftar Drop-down menggunakan tag `select` digunakan untuk membuat daftar drop- 
    down. 
@@ -56,7 +56,8 @@
 
    Lalu, isikan data-datanya klik kirim. 
    
-   ![hasil11](https://user-images.githubusercontent.com/62318055/84509402-d80a4600-aced-11ea-8eb7-0871ddd61dda.png
+   ![hasil11](https://user-images.githubusercontent.com/62318055/84509402-d80a4600-aced-11ea-8eb7-0871ddd61dda.png) 
+
    Maka akan muncul tampilan data yang telah diisi pada form html. 
    
    ![hasil111](https://user-images.githubusercontent.com/62318055/84508237-333b3900-acec-11ea-84ea-f70528f49fec.png)
@@ -116,15 +117,18 @@
    Pada bagian menampilkan Bahasa Pemograman yang disukai menggunakan Conditional Statements IF karena terdapat beberapa 
    pilihan (dapat memilih lebih dari 1), **IF(isset($_POST[“ ”])** digunakan untuk memberikan pilihan kondisi pada masing- 
    masing checkbox lalu menampilkan value dari input checkbox jika terdapat beberapa pilihan  
+   
    ![mhs](https://user-images.githubusercontent.com/62318055/84509626-2fa8b180-acee-11ea-98c1-6d715e0ce971.PNG)
 
 3. letakkan file html dan php tersebut pada **Xampp/htdocs/test** untuk dapat dijalankan pada web browser.
    ![LOK](https://user-images.githubusercontent.com/62318055/84509624-2e778480-acee-11ea-8866-6ba3e0ac3d5f.PNG)
 
 4. ketikan **http://localhost/test/inputform.html.**
+   
    ![hasil2](https://user-images.githubusercontent.com/62318055/84509732-549d2480-acee-11ea-9b5e-a2c479329af8.PNG)
 
    Lalu, isikan data-datanya klik kirim.
+   
    ![hasil22](https://user-images.githubusercontent.com/62318055/84509733-55ce5180-acee-11ea-8de0-0eb7ae15b69b.png)
 
    maka akan muncul tampilan data yang telah diisi pada form html.
