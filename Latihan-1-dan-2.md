@@ -17,7 +17,7 @@
    **Jenis Kelamin** dengan menggunakan tag `input` dan **type Radio**. **Atribut name** diperlukan untuk 
    mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan 
    dikirimkan).
-
+   ![b](https://user-images.githubusercontent.com/62318055/84508288-42ba8200-acec-11ea-99ee-668a12a507d0.png)
 
    **Program Studi** dengan membuat daftar Drop-down menggunakan tag `select` digunakan untuk membuat daftar drop- 
    down. 
@@ -25,7 +25,7 @@
    nama, tidak ada data dari daftar drop-down yang akan dikirimkan). kemudian menggunakan Tag `option` di dalam elemen 
    `select` menentukan opsi (hanya bisa memilih satu pilihan) yang tersedia di daftar. Untuk Value digunakan untuk 
    memberikan nilai pada label.
-
+   
 
    **KIRIM** dengan menggunakan tag `input` dan **type submit**. Saat diklik kirim maka halaman akan merujuk ke file 
    biodata.php 
