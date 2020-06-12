@@ -45,11 +45,11 @@
 
 3. Untuk menjalankan program php letakkan file html dan php tersebut pada **Xampp/htdocs** yang merupakan lokasi default 
    untuk meletakkan halaman web dan aplikasi web di XAMPP. Lalu, membuat folder baru dengan nama **“test”**.
-   
+   ![lokasi](https://user-images.githubusercontent.com/62318055/84508243-3504fc80-acec-11ea-95d8-e1c1040cf374.PNG)
 
 4. Untuk mencobanya terlebih dahulu hidupkan xampp (apache, mysql), kemudian jalankan web browser. Tuliskan alamat 
    **http://localhost/test/inputform.html** 
-
+   
 
    Lalu, isikan data-datanya klik kirim. 
 
