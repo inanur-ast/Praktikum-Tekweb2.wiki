@@ -4,30 +4,30 @@
 1. Menulis kode html untuk form, dengan menggunakan editor (saya menggunakan vscode) dan simpan kedalam file berekstensi 
    .html.
    **inputform.html**
-   Untuk pembuatan Form dengan menggunakan **tag <form></form>** yang didalamnya terdiri dari Nim, Nama, Jenis Kelamin, 
+   Untuk pembuatan Form dengan menggunakan Tag `Form` yang didalamnya terdiri dari Nim, Nama, Jenis Kelamin, 
    dan Program Studi. Pada bagian **atribute action** diisi dengan biodata.php yaitu  tempat untuk mengirim formulir-data 
    saat formulir dikirimkan. Kemudian **atribute method** menggunakan POST yaitu mengirimkan variabel ke server dalam 
    bentuk environment variabel yang dikirim ke server (tidak muncul di url).
 
-   **NIM** dan **Nama** dengan menggunakan **tag <input>** dan **type Text**. **Atribut name** diperlukan untuk 
+   **NIM** dan **Nama** dengan menggunakan Tag `Input` dan **type Text**. **Atribut name** diperlukan untuk 
    mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan 
    dikirimkan).
 
 
-   **Jenis Kelamin** dengan menggunakan **tag <input>** dan **type Radio**. **Atribut name** diperlukan untuk 
+   **Jenis Kelamin** dengan menggunakan tag `input` dan **type Radio**. **Atribut name** diperlukan untuk 
    mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan 
    dikirimkan).
 
 
-   **Program Studi** dengan membuat daftar Drop-down menggunakan **tag <select>** digunakan untuk membuat daftar drop- 
+   **Program Studi** dengan membuat daftar Drop-down menggunakan tag `select` digunakan untuk membuat daftar drop- 
    down. 
    **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut 
-   nama, tidak ada data dari daftar drop-down yang akan dikirimkan). kemudian menggunakan **Tag <option>** di dalam elemen 
-   <select> menentukan opsi (hanya bisa memilih satu pilihan) yang tersedia di daftar. Untuk Value digunakan untuk 
+   nama, tidak ada data dari daftar drop-down yang akan dikirimkan). kemudian menggunakan Tag `option` di dalam elemen 
+   `select` menentukan opsi (hanya bisa memilih satu pilihan) yang tersedia di daftar. Untuk Value digunakan untuk 
    memberikan nilai pada label.
 
 
-   **KIRIM** dengan menggunakan** tag <input> **dan **type submit**. Saat diklik kirim maka halaman akan merujuk ke file 
+   **KIRIM** dengan menggunakan tag `input` dan **type submit**. Saat diklik kirim maka halaman akan merujuk ke file 
    biodata.php 
 
 
@@ -38,8 +38,8 @@
    Echo digunakan untuk menampilkan teks. **$ _POST** adalah array variabel yang diteruskan ke skrip saat ini melalui 
    metode HTTP POST.  Maka jika dituliskan **$_POST[“nim”]** maka akan menampilkan value NIM sesuai dengan atribut name 
    yang dituju pada file Html.
-   Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai **Tag <table></table>**. **Tag <tr> 
-   **mendefinisikan baris tabel dan **Tag <td>** mendefinisikan sel tabel. **Tag <b>** atau Bold digunakan untuk 
+   Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai Tag `table`. Tag `tr` 
+   **mendefinisikan baris tabel dan Tag `td` mendefinisikan sel tabel. Tag `b` atau Bold digunakan untuk 
    mempertebal tulisan. 
 
 
@@ -59,43 +59,46 @@
    Maka akan muncul tampilan data yang telah diisi pada form html. 
 
 ## LATIHAN 2
+***
+
+
 1. Menulis kode html yang sudah tertera di **latihan 2** dapat menggunakan editor (saya menggunakan vscode) dan simpan 
    kedalam file berekstensi .html.
    **formhs.html**
-   Untuk pembuatan Form dengan menggunakan **tag <form></form>** yang didalamnya terdiri dari Nim, Nama, Jenis Kelamin, 
+   Untuk pembuatan Form dengan menggunakan tag `form `yang didalamnya terdiri dari Nim, Nama, Jenis Kelamin, 
    Alamat, Program Studi, dan Bahasa Pemograman yang disukai . 
    Pada bagian **atribute action** diisi dengan biodata.php yaitu tempat untuk mengirim formulir-data saat formulir 
    dikirimkan. Kemudian atribute method menggunakan POST yaitu mengirimkan variabel ke server dalam bentuk environment 
    variabel yang dikirim ke server (tidak muncul di url).
 
-   **NIM** dan **Nama** dengan menggunakan **tag <input>** dan **type Text**. **Atribut name** diperlukan untuk 
+   **NIM** dan **Nama** dengan menggunakan tag `input` dan **type Text**. **Atribut name** diperlukan untuk 
    mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan 
    dikirimkan).
 
 
-   **Jenis Kelamin** dengan menggunakan **tag <input>** dan **type Radio**. Atribut name diperlukan untuk mereferensikan 
+   **Jenis Kelamin** dengan menggunakan tag `input` dan **type Radio**. Atribut name diperlukan untuk mereferensikan 
    data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan dikirimkan).
  
 
-   **Alamat** dengan menggunakan **Tag <TextArea>** untuk membuat seperti kolom komentar yang berisi karakter yang tidak 
+   **Alamat** dengan menggunakan Tag `TextArea` untuk membuat seperti kolom komentar yang berisi karakter yang tidak 
    terbatas, dan teks ditampilkan dalam font dengan lebar tetap (biasanya Kurir). Ukuran area teks ditentukan oleh atribut 
-   **<cols>** dan **<rows>**. **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan 
+  ` cols` dan `rows`. **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan 
    (jika menghilangkan atribut nama, tidak ada data yang akan dikirimkan).
 
 
-   **Program Studi** dengan membuat daftar Drop-down menggunakan** tag <select>** digunakan untuk membuat daftar drop- 
+   **Program Studi** dengan membuat daftar Drop-down menggunakan tag `select ` digunakan untuk membuat daftar drop- 
    down. 
    **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut 
-   nama, tidak ada data dari daftar drop-down yang akan dikirimkan). kemudian menggunakan **Tag <option>** di dalam elemen 
-   <select> menentukan opsi yang tersedia di daftar turun bawah. Untuk Value digunakan untuk memberikan nilai pada label.
+   nama, tidak ada data dari daftar drop-down yang akan dikirimkan). kemudian menggunakan Tag `option` di dalam elemen 
+   `select` menentukan opsi yang tersedia di daftar turun bawah. Untuk Value digunakan untuk memberikan nilai pada label.
 
 
-   **Bahasa Pemograman yang disukai** dengan menggunakan **tag<input>** dan **type checkbox** yaitu dapat memilih pilihan 
+   **Bahasa Pemograman yang disukai** dengan menggunakan tag `input` dan **type checkbox** yaitu dapat memilih pilihan 
    lebih dari 1. **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan (jika 
    menghilangkan atribut nama, tidak ada data yang akan dikirimkan).
 
 
-   **KIRIM** dengan menggunakan **tag <input>** dan **type submit**. Saat diklik kirim maka halaman akan merujuk ke file 
+   **KIRIM** dengan menggunakan **tag `input` dan **type submit**. Saat diklik kirim maka halaman akan merujuk ke file 
    mhs.php 
 
 
@@ -104,8 +107,8 @@
    **Echo** digunakan untuk menampilkan teks. **$ _POST** adalah array variabel yang diteruskan ke skrip saat ini melalui 
    metode HTTP POST. Maka jika dituliskan **$_POST[“nama”]** maka akan menampilkan value nama sesuai dengan atribut name 
    yang dituju pada file Html.
-   Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai **Tag <table></table>**. **Tag <tr>** 
-   mendefinisikan baris tabel dan **Tag <td>** mendefinisikan sel tabel. **Tag <b>** atau Bold digunakan untuk mempertebal 
+   Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai Tag `table`. Tag `tr` 
+   mendefinisikan baris tabel dan Tag `td` mendefinisikan sel tabel. Tag `b` atau Bold digunakan untuk mempertebal 
    tulisan.
    Pada bagian menampilkan Bahasa Pemograman yang disukai menggunakan Conditional Statements IF karena terdapat beberapa 
    pilihan (dapat memilih lebih dari 1), **IF(isset($_POST[“ ”])** digunakan untuk memberikan pilihan kondisi pada masing- 
@@ -122,3 +125,5 @@
 
 
    maka akan muncul tampilan data yang telah diisi pada form html.
+
+***
