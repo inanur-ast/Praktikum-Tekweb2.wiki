@@ -56,7 +56,7 @@
 
    Lalu, isikan data-datanya klik kirim. 
    
-   ![hasil11](https://user-images.githubusercontent.com/62318055/84508319-4e0dad80-acec-11ea-9140-d649d8875597.png)
+   ![hasil11](https://user-images.githubusercontent.com/62318055/84509402-d80a4600-aced-11ea-8eb7-0871ddd61dda.png
    Maka akan muncul tampilan data yang telah diisi pada form html. 
    
    ![hasil111](https://user-images.githubusercontent.com/62318055/84508237-333b3900-acec-11ea-84ea-f70528f49fec.png)
@@ -77,33 +77,33 @@
    **NIM** dan **Nama** dengan menggunakan tag `input` dan **type Text**. **Atribut name** diperlukan untuk 
    mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan 
    dikirimkan).
-   
+   ![e](https://user-images.githubusercontent.com/62318055/84509629-32a3a200-acee-11ea-9c4d-279d1e6f6dba.png)
 
    **Jenis Kelamin** dengan menggunakan tag `input` dan **type Radio**. Atribut name diperlukan untuk mereferensikan 
    data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan dikirimkan).
- 
+    ![f](https://user-images.githubusercontent.com/62318055/84509669-40f1be00-acee-11ea-94c2-06355ba944a1.png)
 
    **Alamat** dengan menggunakan Tag `TextArea` untuk membuat seperti kolom komentar yang berisi karakter yang tidak 
    terbatas, dan teks ditampilkan dalam font dengan lebar tetap (biasanya Kurir). Ukuran area teks ditentukan oleh atribut 
   ` cols` dan `rows`. **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan 
    (jika menghilangkan atribut nama, tidak ada data yang akan dikirimkan).
-
+    ![g](https://user-images.githubusercontent.com/62318055/84509689-46e79f00-acee-11ea-8181-d1d3286f7b46.png)
 
    **Program Studi** dengan membuat daftar Drop-down menggunakan tag `select ` digunakan untuk membuat daftar drop- 
    down. 
    **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut 
    nama, tidak ada data dari daftar drop-down yang akan dikirimkan). kemudian menggunakan Tag `option` di dalam elemen 
    `select` menentukan opsi yang tersedia di daftar turun bawah. Untuk Value digunakan untuk memberikan nilai pada label.
-
+   ![h](https://user-images.githubusercontent.com/62318055/84509703-4b13bc80-acee-11ea-9ac2-daf88ab40171.png)
 
    **Bahasa Pemograman yang disukai** dengan menggunakan tag `input` dan **type checkbox** yaitu dapat memilih pilihan 
    lebih dari 1. **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan (jika 
    menghilangkan atribut nama, tidak ada data yang akan dikirimkan).
-
+   ![i](https://user-images.githubusercontent.com/62318055/84509585-1f90d200-acee-11ea-9821-546d0b4c94b5.png)
 
    **KIRIM** dengan menggunakan **tag `input` dan **type submit**. Saat diklik kirim maka halaman akan merujuk ke file 
    mhs.php 
-
+   ![j](https://user-images.githubusercontent.com/62318055/84509605-27507680-acee-11ea-9fe0-3c9007a934b9.png)
 
 2. kemudian membuat program form phpnya yang digunakan untuk memunculkan hasil input html.
    **mhs.php**
@@ -116,17 +116,27 @@
    Pada bagian menampilkan Bahasa Pemograman yang disukai menggunakan Conditional Statements IF karena terdapat beberapa 
    pilihan (dapat memilih lebih dari 1), **IF(isset($_POST[“ ”])** digunakan untuk memberikan pilihan kondisi pada masing- 
    masing checkbox lalu menampilkan value dari input checkbox jika terdapat beberapa pilihan  
-
+   ![mhs](https://user-images.githubusercontent.com/62318055/84509626-2fa8b180-acee-11ea-98c1-6d715e0ce971.PNG)
 
 3. letakkan file html dan php tersebut pada **Xampp/htdocs/test** untuk dapat dijalankan pada web browser.
-
+   ![LOK](https://user-images.githubusercontent.com/62318055/84509624-2e778480-acee-11ea-8866-6ba3e0ac3d5f.PNG)
 
 4. ketikan **http://localhost/test/inputform.html.**
-
+   ![hasil2](https://user-images.githubusercontent.com/62318055/84509732-549d2480-acee-11ea-9b5e-a2c479329af8.PNG)
 
    Lalu, isikan data-datanya klik kirim.
-
+   ![hasil22](https://user-images.githubusercontent.com/62318055/84509733-55ce5180-acee-11ea-8de0-0eb7ae15b69b.png)
 
    maka akan muncul tampilan data yang telah diisi pada form html.
+   ![hasil222](https://user-images.githubusercontent.com/62318055/84509583-1dc70e80-acee-11ea-9a36-c95964852ad5.PNG)
 
 ***
+
+
+
+
+
+
+
+
+
