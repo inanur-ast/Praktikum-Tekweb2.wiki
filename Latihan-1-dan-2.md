@@ -41,14 +41,12 @@
    Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai Tag `table`. Tag `tr` 
    **mendefinisikan baris tabel dan Tag `td` mendefinisikan sel tabel. Tag `b` atau Bold digunakan untuk 
    mempertebal tulisan. 
-   
+   ![bio](https://user-images.githubusercontent.com/62318055/84508295-451cdc00-acec-11ea-94cb-7a00e86a54a8.PNG)
 
 3. Untuk menjalankan program php letakkan file html dan php tersebut pada **Xampp/htdocs** yang merupakan lokasi default 
    untuk meletakkan halaman web dan aplikasi web di XAMPP. Lalu, membuat folder baru dengan nama **“test”**.
+   
 
-
- 
- 
 4. Untuk mencobanya terlebih dahulu hidupkan xampp (apache, mysql), kemudian jalankan web browser. Tuliskan alamat 
    **http://localhost/test/inputform.html** 
 
