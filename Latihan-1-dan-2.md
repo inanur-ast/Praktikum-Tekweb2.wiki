@@ -1,7 +1,9 @@
 # LATIHAN 1
 1. Menulis kode html untuk form, dengan menggunakan editor (saya menggunakan vscode) dan simpan kedalam file berekstensi .html.
-   **inputform.html**
-Untuk pembuatan Form dengan menggunakan **tag <form></form>** yang didalamnya terdiri dari Nim, Nama, Jenis Kelamin, dan Program Studi. Pada bagian **atribute action** diisi dengan biodata.php yaitu  tempat untuk mengirim formulir-data saat formulir dikirimkan. Kemudian **atribute method** menggunakan POST yaitu mengirimkan variabel ke server dalam bentuk environment variabel yang dikirim ke server (tidak muncul di url).
+**inputform.html**
+Untuk pembuatan Form dengan menggunakan **tag <form></form>** yang didalamnya terdiri dari Nim, Nama, Jenis Kelamin, dan 
+Program Studi. Pada bagian **atribute action** diisi dengan biodata.php yaitu  tempat untuk mengirim formulir-data saat 
+formulir dikirimkan. Kemudian **atribute method** menggunakan POST yaitu mengirimkan variabel ke server dalam bentuk environment variabel yang dikirim ke server (tidak muncul di url).
 
 **NIM** dan **Nama** dengan menggunakan **tag <input>** dan **type Text**. **Atribut name** diperlukan untuk mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan dikirimkan).
 
@@ -18,11 +20,15 @@ Untuk pembuatan Form dengan menggunakan **tag <form></form>** yang didalamnya te
 
 2. kemudian menulis kode php yang digunakan untuk menampilkan hasil data yang kita tuliskan pada form html tersebut setelah diklik tombol submit. Sehingga penulisannya pun harus diperhatikan antara penulisan pada html dan php karena jika salah sedikit saja akan terjadi error.  
 **biodata.php**
-Echo digunakan untuk menampilkan teks. **$ _POST** adalah array variabel yang diteruskan ke skrip saat ini melalui metode HTTP POST.  Maka jika dituliskan **$_POST[“nim”]** maka akan menampilkan value NIM sesuai dengan atribut name yang dituju pada file Html.
-Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai **Tag <table></table>**. **Tag <tr> **mendefinisikan baris tabel dan **Tag <td>** mendefinisikan sel tabel. **Tag <b>** atau Bold digunakan untuk mempertebal tulisan. 
+Echo digunakan untuk menampilkan teks. **$ _POST** adalah array variabel yang diteruskan ke skrip saat ini melalui metode 
+ HTTP POST.  Maka jika dituliskan **$_POST[“nim”]** maka akan menampilkan value NIM sesuai dengan atribut name yang dituju 
+ pada file Html.
+ Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai **Tag <table></table>**. **Tag <tr> **mendefinisikan baris tabel dan **Tag <td>** mendefinisikan sel tabel. **Tag <b>** atau Bold digunakan untuk mempertebal 
+ tulisan. 
 
 
-3.Untuk menjalankan program php letakkan file html dan php tersebut pada **Xampp/htdocs** yang merupakan lokasi default untuk meletakkan halaman web dan aplikasi web di XAMPP. Lalu, membuat folder baru dengan nama **“test”**.
+3.Untuk menjalankan program php letakkan file html dan php tersebut pada **Xampp/htdocs** yang merupakan lokasi default 
+  untuk meletakkan halaman web dan aplikasi web di XAMPP. Lalu, membuat folder baru dengan nama **“test”**.
 
 
  
@@ -30,10 +36,10 @@ Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai 
 4.Untuk mencobanya terlebih dahulu hidupkan xampp (apache, mysql), kemudian jalankan web browser. Tuliskan alamat **http://localhost/test/inputform.html** 
 
 
-Lalu, isikan data-datanya klik kirim. 
+  Lalu, isikan data-datanya klik kirim. 
 
 
-Maka akan muncul tampilan data yang telah diisi pada form html. 
+  Maka akan muncul tampilan data yang telah diisi pada form html. 
 
 # LATIHAN 2
 1. Menulis kode html yang sudah tertera di **latihan 2** dapat menggunakan editor (saya menggunakan vscode) dan simpan kedalam file berekstensi .html.
