@@ -12,7 +12,7 @@
    **NIM** dan **Nama** dengan menggunakan Tag `Input` dan **type Text**. **Atribut name** diperlukan untuk 
    mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan 
    dikirimkan).
-
+   ![a](https://user-images.githubusercontent.com/62318055/84508259-39311a00-acec-11ea-99c1-1afcc8647fc3.png)
 
    **Jenis Kelamin** dengan menggunakan tag `input` dan **type Radio**. **Atribut name** diperlukan untuk 
    mereferensikan data formulir setelah formulir dikirimkan (jika menghilangkan atribut nama, tidak ada data yang akan 
