@@ -121,6 +121,7 @@
    ![mhs](https://user-images.githubusercontent.com/62318055/84509626-2fa8b180-acee-11ea-98c1-6d715e0ce971.PNG)
 
 3. letakkan file html dan php tersebut pada **Xampp/htdocs/test** untuk dapat dijalankan pada web browser.
+   
    ![LOK](https://user-images.githubusercontent.com/62318055/84509624-2e778480-acee-11ea-8866-6ba3e0ac3d5f.PNG)
 
 4. ketikan **http://localhost/test/inputform.html.**
