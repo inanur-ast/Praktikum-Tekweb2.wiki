@@ -29,7 +29,7 @@
 
    **KIRIM** dengan menggunakan tag `input` dan **type submit**. Saat diklik kirim maka halaman akan merujuk ke file 
    biodata.php 
-   
+   ![d](https://user-images.githubusercontent.com/62318055/84508307-4a7a2680-acec-11ea-84e8-3459c2cc7f15.png)
 
 2. kemudian menulis kode php yang digunakan untuk menampilkan hasil data yang kita tuliskan pada form html tersebut 
    setelah diklik tombol submit. Sehingga penulisannya pun harus diperhatikan antara penulisan pada html dan php karena 
@@ -41,7 +41,7 @@
    Apabila hasil data dari html tersebut akan ditampilan dengan tabel maka memakai Tag `table`. Tag `tr` 
    **mendefinisikan baris tabel dan Tag `td` mendefinisikan sel tabel. Tag `b` atau Bold digunakan untuk 
    mempertebal tulisan. 
-
+   
 
 3. Untuk menjalankan program php letakkan file html dan php tersebut pada **Xampp/htdocs** yang merupakan lokasi default 
    untuk meletakkan halaman web dan aplikasi web di XAMPP. Lalu, membuat folder baru dengan nama **“test”**.
